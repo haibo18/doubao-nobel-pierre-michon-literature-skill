@@ -1,0 +1,10 @@
+name = "doubao-nobel-pierre-michon-literature-skill"
+
+[[lean_lib]]
+name = "NobelDaily"
+
+[[lean_exe]]
+name = "NobelDaily"
+root = "NobelDaily"
+
+defaultTargets = ["NobelDaily"]
